@@ -10,6 +10,7 @@ export const site = {
     <br />
     I work on learning-based methods that enable robots to perceive, act, and
     generalise across tasks and environments.
+    I am supervised by Ingmar Posner and Yee Whye Teh.
   `,
 
   metaDescription:'Rhodes Scholar and PhD student in Statistics and Machine Learning at the University of Oxford, researching machine learning and robotics.',
